@@ -8,7 +8,7 @@ import (
 	"net/http/httptest"
 	"time"
 
-	ogenhealth "github.com/ogen-contrib/ogen-health"
+	"github.com/ogen-contrib/ogenhealth"
 )
 
 func ExampleNew() {

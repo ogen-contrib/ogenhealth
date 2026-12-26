@@ -1,5 +1,5 @@
 {
-  description = "ogen-health — zero-dependency HTTP health probe library";
+  description = "ogenhealth — zero-dependency HTTP health probe library";
 
   nixConfig = {
     extra-substituters = [ "https://ralch.cachix.org" ];
@@ -26,7 +26,7 @@
       in
       {
         devShells.default = pkgs.mkShell {
-          name = "ogen-health";
+          name = "ogenhealth";
           packages = [
             devcontainer-env.packages.${system}.default
             pkgs.go_1_27

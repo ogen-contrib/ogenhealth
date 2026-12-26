@@ -14,7 +14,7 @@ import (
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
 
-	ogenhealth "github.com/ogen-contrib/ogen-health"
+	"github.com/ogen-contrib/ogenhealth"
 )
 
 type customNamedCheck struct {

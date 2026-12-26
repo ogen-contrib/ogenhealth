@@ -1,4 +1,4 @@
-module github.com/ogen-contrib/ogen-health
+module github.com/ogen-contrib/ogenhealth
 
 go 1.27.0
 

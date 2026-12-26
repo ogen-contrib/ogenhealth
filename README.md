@@ -1,9 +1,9 @@
-# ogen-health
+# ogenhealth
 
-[![CI](https://github.com/ogen-contrib/ogen-health/actions/workflows/ci.yml/badge.svg)](https://github.com/ogen-contrib/ogen-health/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/ogen-contrib/ogen-health?include_prereleases)](https://github.com/ogen-contrib/ogen-health/releases)
-[![Go Reference](https://pkg.go.dev/badge/github.com/ogen-contrib/ogen-health.svg)](https://pkg.go.dev/github.com/ogen-contrib/ogen-health)
-[![License](https://img.shields.io/github/license/ogen-contrib/ogen-health)](LICENSE)
+[![CI](https://github.com/ogen-contrib/ogenhealth/actions/workflows/ci.yml/badge.svg)](https://github.com/ogen-contrib/ogenhealth/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/ogen-contrib/ogenhealth?include_prereleases)](https://github.com/ogen-contrib/ogenhealth/releases)
+[![Go Reference](https://pkg.go.dev/badge/github.com/ogen-contrib/ogenhealth.svg)](https://pkg.go.dev/github.com/ogen-contrib/ogenhealth)
+[![License](https://img.shields.io/github/license/ogen-contrib/ogenhealth)](LICENSE)
 [![Go](https://img.shields.io/badge/Go-1.27-00ADD8?logo=go&logoColor=white)](https://go.dev)
 
 `ogenhealth` is a zero-dependency, production-grade HTTP health probe library for Go services. It serves liveness (`/health/live`), readiness (`/health/ready`), and startup (`/health/startup`) probes with public-listener safety by default, concurrent panic-safe check execution, graceful-shutdown draining, and reusable `Latch` and `Cache` check decorators.
@@ -21,7 +21,7 @@
 ## Installation
 
 ```bash
-go get github.com/ogen-contrib/ogen-health
+go get github.com/ogen-contrib/ogenhealth
 ```
 
 ## Usage
